@@ -4,3 +4,5 @@
 ### The FTC People have decided to use Android Apps and phones to control the robots since the 2015-16 competition season, so this guide will be using Java all throughout, the programming language of the Android OS! These guys have some of their own guides that accompany the [official code](https://github.com/ftctechnh/ftc_app) that they post and tell us to use [Android Studio](https://developer.android.com/studio/index.html) to get to building our Android apps for the robot controlling phones
 
 ### Our team made copy of their [official code](https://github.com/MiltonStatic5060/ftc_app) (totally legal!) and we have our own simple-ish ways of building our Android apps, but you eager beavers out there can get an early start at home on your own computer with the links provided above.  This guide will walk you through most of the steps of the process, maybe all steps in the future.  This kind of thing takes time so maybe wait for some things to be written here and just listen at club meetings.
+
+### Btw, the original documentation, the javadoc, is available [here](https://miltonstatic5060.github.io/5060-tutorials/index.html) in case you wanted the original stuff.
