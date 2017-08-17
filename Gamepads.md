@@ -43,7 +43,7 @@ We are always allowed to use two gamepads, `gamepad1` and `gamepad2`.
 
     //analog stick has same -1 to 1 values
     //as the input for the motors' power
-    motorL.setPower( gamepad2.left_stick_y );
-    motorR.setPower( gamepad2.right_stick_y );
+        motorL.setPower( gamepad2.left_stick_y );
+        motorR.setPower( gamepad2.right_stick_y );
     /**this is tank style driving!**/
 
