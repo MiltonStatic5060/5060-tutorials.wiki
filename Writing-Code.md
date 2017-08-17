@@ -77,12 +77,32 @@ Then there are **Device Types** (not actually some official term but let's use i
 
 ---
 # Init Functions
-In initialization we do things like activating individual robot devices, motors, servos, sensors, etc.
-
-   public void init(){
+In initialization we do things like activating individual robot devices, motors, servos, sensors, etc.  
+  
+     public void init(){
        motorLeft = hardwareMap.dcMotor.get("bob");
        //We name motors whatever we want on the phone, which is the "bob" part
        motorLeft.setMode(RUN_WITHOUT_ENCODERS);
        //Or we can set some modes
 
-We also sometimes store other information in variables
+Things you can do to activate robot devices:  
+- [DcMotor]()
+- [Servo]()
+- [DcMotorController]()
+- [ServoController]()
+Go to the [Device Types]() page to learn more about which functions can be run during init
+
+# Loop Functions
+In the loop we write commands and conditional statements to control the robot.  These things are looped around continuously until the robot is stopped.
+
+    public void loop(){
+        motorLeft.setPower(gamepad1.left_stick_y);
+        //set the power value to something between -1 and 1
+        //left_stick_y will return or give a value between -1 and 1
+
+        if(gamepad2.a){ //this is game controller 2's "a" button
+            motorLeft.setPower(-1); //Full power, backwards
+        }
+    }
+
+Go to the [Device Types]() page to learn more about which functions can be run during loop
