@@ -91,7 +91,7 @@ Things you can do to activate robot devices:
 - [DcMotorController]()
 - [ServoController]()
 
-Go to the [Device Types]() page to learn more about which functions can be run during init
+Go to the [Device Types](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Device-Types) page to learn more about which functions can be run during init
 
 # Loop Functions
 In the loop we write commands and conditional statements to control the robot.  These things are looped around continuously until the robot is stopped.
@@ -106,6 +106,6 @@ In the loop we write commands and conditional statements to control the robot.  
         }
     }
 
-Go to the [Device Types]() page to learn more about which functions can be run during loop  
+Go to the [Device Types](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Device-Types) page to learn more about which functions can be run during loop  
 
 [Back to the Top](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Writing-Code#top)
