@@ -55,3 +55,21 @@ You may change the position of the servo only in this section!
 
 *** ***Weird Note:*** *** you are sort of allowed to set a position for some servos in initialization, but that's only for gates or whatever that have a start position.  You also have to inform Competition judges of this act in the case that you do so. Best no to even move servos until loop phase so they can penalize you either way.
 
+# DcMotorController
+Description:
+Variable Type:
+Example Usage:
+
+## Initialization Usage
+
+## Loop Usage
+
+# ServoController
+Description:
+Variable Type:
+Example Usage:
+
+## Initialization Usage
+
+## Loop Usage
+
