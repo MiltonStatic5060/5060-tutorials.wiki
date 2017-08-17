@@ -1,13 +1,4 @@
 ### Documentation:
-Robot Setup:
-- [Hardware Map]()
-- [Controllers and Modules]()
-
-System Requirements:
-- [Android Studio and Android SDK]()
-- [Building Android App with Gradle]()
-- [Running on Phones]()
-
 General Code Writing:
 - [OpModes](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Writing-Code#opmodes)  
 - [Variable Types](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Writing-Code#variable-types)  
@@ -20,3 +11,12 @@ Specific Device Functions
 - [Sensors](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Sensors)
 - [DcMotor](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Device-Types#dc-motor)
 - [Servo](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Device-Types#servo)
+
+Robot Setup:
+- [Hardware Map]()
+- [Controllers and Modules]()
+
+System Requirements:
+- [Android Studio and Android SDK]()
+- [Building Android App with Gradle]()
+- [Running on Phones]()
