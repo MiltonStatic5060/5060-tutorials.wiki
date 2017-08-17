@@ -1,7 +1,7 @@
 First of all, we use a programming language called **Java**  
 For those who care to know, **Java** is an object-oriented, statically-typed language.
 
-Some basic rules for Java include always ending your code lines with semicolons, and always naming the type of you variables when creating them.
+Some basic rules for Java include always ending your code lines with semicolons, and always naming the type of your variables when creating them.
   
 When programming this robot, there are some basic things you need to do.  
 You need to use and make **Variables** and **Functions**.    
