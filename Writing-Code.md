@@ -11,6 +11,7 @@ You need to use and make **Variables** and **Functions**.
 
 ---  
 
+# OpModes
 The robot is controlled using different **opmodes**. These are **Java classes** that act as the blueprint for controlling the robot.  These opmodes are put together into an Android app that then is installed on a set of phones.  Two phones communicate with each other, one on the robot which we install and modify, and one phone with a driver who uses it to control the robot phone.
   
 Each opmode has a set template which we programmers simply fill in.    
@@ -56,4 +57,20 @@ All of these sections are held within code that looks like this:
             //inside stuff
         }
     }
-    
+
+# Variable Types
+Programming languages use variables to store data and information.  This data can be numbers, letters, words, boolean (true/false).  All variables have a variable type to them.  Only variables of the same type can usually be added or subtracted, or combined in certain such ways.  
+**Primitive Types** are built-in Java types that can store a number, letter or boolean.
+These are pretty much the only primitive types we care about for the robot.
+- `double` is a variable that can hold a decimal number and can be negative or positive.
+- `int` is a variable that can hold any integer value (there is a size limit actually but it's like 1000 or -999).
+- `boolean` is a variable that can hold a `true` or a `false`
+
+Then there are **Device Types** (not actually some official term but let's use it to make things simple).  
+- `DcMotor`
+- `Servo`
+- `TouchSensor`
+- `UltrasonicSensor`
+- `DcMotorController`
+- `ServoController`
+- and a whole bunch of other ones
