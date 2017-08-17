@@ -74,3 +74,15 @@ Then there are **Device Types** (not actually some official term but let's use i
 - [`DcMotorController`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/DcMotorController.html)
 - [`ServoController`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/ServoController.html)
 - [and a whole bunch of other ones](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/package-summary.html)
+
+---
+# Init Functions
+In initialization we do things like activating individual robot devices, motors, servos, sensors, etc.
+
+   public void init(){
+       motorLeft = hardwareMap.dcMotor.get("bob");
+       //We name motors whatever we want on the phone, which is the "bob" part
+       motorLeft.setMode(RUN_WITHOUT_ENCODERS);
+       //Or we can set some modes
+
+We also sometimes store other information in variables
