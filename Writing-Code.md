@@ -67,10 +67,10 @@ These are pretty much the only primitive types we care about for the robot.
 - `boolean` is a variable that can hold a `true` or a `false`
 
 Then there are **Device Types** (not actually some official term but let's use it to make things simple).  
-- `DcMotor`
-- `Servo`
-- `TouchSensor`
-- `UltrasonicSensor`
-- `DcMotorController`
-- `ServoController`
-- and a whole bunch of other ones
+- [`DcMotor`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/DcMotor.html)
+- [`Servo`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/Servo.html)
+- [`TouchSensor`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/TouchSensor.html)
+- [`UltrasonicSensor`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/UltrasonicSensor.html)
+- [`DcMotorController`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/DcMotorController.html)
+- [`ServoController`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/ServoController.html)
+- [and a whole bunch of other ones](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/package-summary.html)
