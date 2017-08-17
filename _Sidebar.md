@@ -15,7 +15,8 @@ General Code Writing:
 - [Loop Functions](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Writing-Code#loop-functions)  
 
 Specific Device Functions
-- [Device Types]()
+- [Device Types](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Device-Types)
 - [Gamepad Control](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Writing-Code#gamepad-control)  
-- [Sensors]()
-- [DcMotor and Servo]()
+- [Sensors](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Sensors)
+- [DcMotor](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Device-Types#dc-motor)
+- [Servo](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Device-Types#servo)

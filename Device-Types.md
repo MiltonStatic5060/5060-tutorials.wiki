@@ -27,5 +27,26 @@ Go ahead and set the power of the motors whenever you want to now, this is the o
 
     armMotor.setPower(1); //or whatever. Must set to 0 to stop motor. If you leave it set to 1, and not change it after, it will stay 1.
 
-That's pretty much it.  Here's official [DcMotor](https://miltonstatic5060.github.io/5060-tutorials/index.html) documentation
+That's pretty much it.  Here's the official [DcMotor](https://miltonstatic5060.github.io/5060-tutorials/index.html) documentation
+
+# Servo
+Description:
+Small black box that is able to only rotate 180 degrees or 360 degrees.  There exists a Continuous Servo, basically a pretty slow tiny motor. It is controlled by giving an angle/position so it's good for arms and gates that rotate in a slower fixed manner.
+
+Variable Type:  `Servo`  
+example usage:
+
+    Servo myServo;
+## Initialization Usage
+The hardwareMap usage activates the servo and connects the real world device to your digital variable.  You must use this function for this and any device you ever use from the robot. Motors, Servos, Controllers, Modules, or Sensors.  
+*required
+
+    myServo = hardwareMap.servo.get("this_servo");
+
+## Loop Usage
+You may change the position of the servo only in this section!
+
+    myServo.setPosition(0.5) //takes in decimal value between 0 and 1.  You kind of have to figure out the angle that matches the position value by testing with real robot. Just guess until robot finished or servos are available
+
+*** ***Weird Note:*** *** you are sort of allowed to set a position for some servos in initialization, but that's only for gates or whatever that have a start position.  You also have to inform Competition judges of this act in the case that you do so. Best no to even move servos until loop phase so they can penalize you either way.
 
