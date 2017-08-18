@@ -2,7 +2,7 @@ Gamepads are the game controllers that we use to actually control the robot. The
 
 Gamepads defined in the code give us values when we press a button or move an analog stick.
 
-Most buttons give us true/false. These are:
+***Most buttons give us true/false. These are:***
     
     //true pressed, false unpressed
     a
@@ -21,7 +21,7 @@ Most buttons give us true/false. These are:
     left_stick_button
     right_stick_button
 
-Then there are buttons and sticks that give us a number value, usually decimal, called type `double` in Java.
+***Then there are buttons and sticks that give us a number value, usually decimal, called type `double` in Java.***
 
     left_bumper    //value 0 unpressed, 1 when pressed
     right_bumper
