@@ -30,7 +30,7 @@ Variables store information.  An `int` type variable stores an integer.  A `bool
 
     String myWord = "Hello Programmer";
     System.out.println( myWord );
-    //this prints out the word Hello Programmer
+    //this prints out the text Hello Programmer
     //the double quotes indicate a word, called a string in programming
 
 # Java Classes
