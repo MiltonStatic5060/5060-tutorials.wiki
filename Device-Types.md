@@ -7,7 +7,7 @@ example usage:
 
     DcMotor armMotor;
 
-## Initialization Usage
+### Initialization Usage
 The hardwareMap usage activates the motor and connects the real world device to your digital variable.  You must use this function for this and any device you ever use from the robot. Motors, Servos, Controllers, Modules, or Sensors.  
 *required
 
@@ -22,7 +22,7 @@ NEVER SET THE POWER OF THE MOTORS IN INIT.  THIS WILL MOVE THE MOTORS AND YOU CA
 
     //armMotor.setPower(0); //Don't set power of motors in init!!!
 
-## Loop Usage
+### Loop Usage
 Go ahead and set the power of the motors whenever you want to now, this is the official time for the robot to be able to move.
 
     armMotor.setPower(1); //Must set to 0 to stop motor. 
@@ -49,7 +49,9 @@ The hardwareMap usage activates the servo and connects the real world device to 
 ## Loop Usage
 You may change the position of the servo only in this section!
 
-    myServo.setPosition(0.5) //takes in decimal value between 0 and 1.  
+    myServo.setPosition(0.5) 
+
+    //takes in decimal value between 0 and 1.
     //You kind of have to figure out the angle that matches the position value by testing with real robot. 
     //Just guess until robot finished or servos are available
 
