@@ -1,6 +1,19 @@
 ***This is a crash course in Java, teaching you just enough of the basics to program the robot***
 
 # Programming in General
+
+**Comments**
+Comments are notes in the code and they are ignored by the computer.  
+
+    //This is a single-line comment
+    //This is also a single-line comment
+
+    /** This
+    is a
+    multi-line
+    comment
+    **/
+
 To program one uses **functions** and **variables** to make a computer do computations.  
 
 ***Sometimes they're simple operations:***
