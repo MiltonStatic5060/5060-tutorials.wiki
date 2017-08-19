@@ -1,6 +1,10 @@
-- [How To Java](https://github.com/MiltonStatic5060/5060-tutorials/wiki/How-To-Java)
+
 
 ### Documentation:
+
+Getting Started:
+- [Getting Started](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Getting-Started)
+
 General Code Writing:
 - [How To Java](https://github.com/MiltonStatic5060/5060-tutorials/wiki/How-To-Java)
 - [OpModes](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Writing-Code#opmodes)  
