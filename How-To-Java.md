@@ -47,7 +47,12 @@ Variables store information.  An `int` type variable stores an integer.  A `bool
     //the double quotes indicate a word, called a string in programming
 
 # Java Classes
+In Java, each file of code we write makes a class.  The filename is the class name. Uppercase the first letter, then uppercase the first letter of each word that follows. No spaces.
 
-    public class MyClass {
-
+    public class MyClassIsRightHere {
+        public static void main(){
+            System.out.println("I am function.");
+        }
     }
+
+In a class we make functions and variables.  We make functions by filling them with other functions and variables.  We can make functions that give us back data and then put that into functions again.
