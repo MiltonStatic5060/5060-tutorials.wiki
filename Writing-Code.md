@@ -12,7 +12,7 @@ You must use and make **Variables** and **Functions**.
 ---  
 
 # OpModes
-**Opmodes** are **Java classes** that are the blueprint for controlling the robot.  These opmodes go into an Android app which is installed on two phones that communicate with each other. One on the robot which we install and one phone with a driver with game controllers attached.
+**Opmodes** are **Java classes** that are the blueprint that tell the robot when to move which parts.  These opmodes go into an Android app which is installed on two phones that communicate with each other. One on the robot which we install and one phone with a driver with game controllers attached.
   
 Each opmode starts with a template which we fill in.  
 
