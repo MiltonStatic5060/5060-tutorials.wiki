@@ -16,10 +16,10 @@ Specific Device Functions
 - [Servo](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Device-Types#servo)
 
 Robot Setup:
-- [Hardware Map]()
-- [Controllers and Modules]()
+- [Hardware Map [incomplete]]()
+- [Controllers and Modules [incomplete]]()
 
 System Requirements:
-- [Android Studio and Android SDK]()
-- [Building Android App with Gradle]()
-- [Running on Phones]()
+- [Android Studio and Android SDK [incomplete]]()
+- [Building Android App with Gradle [incomplete]]()
+- [Running on Phones [incomplete]]()
