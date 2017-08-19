@@ -1,21 +1,22 @@
-First of all, we use a programming language called **Java**  
-For those who care to know, **Java** is an object-oriented, statically-typed language.
+We use a programming language, **Java**  
+**Java** is an object-oriented, statically-typed language. (not important)
 
 [Click Here For A Java Crash Course](https://github.com/MiltonStatic5060/5060-tutorials/wiki/How-To-Java)
 
-When programming this robot, there are some basic things you need to do.  
-You need to use and make **Variables** and **Functions**.    
-- **Variables** are used to represent motors, servos, and sensors on the robot.  
-- **Functions** do things for the robot like controlling motors, servos and giving info on sensors.
+For programming, here are the basic things needed.  
+You must use and make **Variables** and **Functions**.    
+- **Variables** represent motors, servos, and sensors on robot.  
+- **Functions** do things. Controlling motors, servos and getting sensor data.
   
 
 ---  
 
 # OpModes
-The robot is controlled using different **opmodes**. These are **Java classes** that act as the blueprint for controlling the robot.  These opmodes are put together into an Android app that then is installed on a set of phones.  Two phones communicate with each other, one on the robot which we install and modify, and one phone with a driver who uses it to control the robot phone.
+**Opmodes** are **Java classes** that are the blueprint for controlling the robot.  These opmodes go into an Android app which is installed on two phones that communicate with each other. One on the robot which we install and one phone with a driver with game controllers attached.
   
-Each opmode has a set template which we programmers simply fill in.    
-There are three sections, the **Variable Section**, the **Initialization Section**, and the **Loop Section**.  Each section represents a stage of the robot's control cycle. Variable Section is when the opmode is first chosen on the phones to use.  Then the robot is Initialized, starting its robot parts. Finally, the robot begins to run and loop a set of commands controlled by a game controller (we have those).  
+Each opmode starts with a template which we fill in.  
+
+Three sections, the **Variable Section**, the **Initialization Section**, and the **Loop Section**. Variable Section starts when the opmode is first chosen on the phones to use.  Then the robot is Initialized, starting its robot parts. Finally, the robot runs and loops a set of commands controlled by the game controller.
 
 --- 
 ***All of these sections are held within code that looks like this:***
@@ -49,14 +50,14 @@ The **Variable Section** is where we define the variables (obviously). Variables
     boolean onTheGround = True;
 --- 
 ### Variable Types
-Programming languages use variables to store data and information.  This data can be numbers, letters, words, boolean (true/false).  All variables have a variable type to them.  Only variables of the same type can usually be added or subtracted, or combined in certain such ways.  
-**Primitive Types** are built-in Java types that can store a number, letter or boolean.
-These are pretty much the only primitive types we care about for the robot.
-- `double` is a variable that can hold a decimal number and can be negative or positive.
-- `int` is a variable that can hold any integer value (there is a size limit actually but it's like 1000 or -999).
-- `boolean` is a variable that can hold a `true` or a `false`
+Variables can store numbers, letters, words, boolean (true/false).  All variables have a type.  Only variables of the same type can usually be added or subtracted, or combined.  **Primitive Types** are basic Java types that store simple stuff  
 
-Then there are **Device Types** (not actually some official term but let's use it to make things simple).  
+These are the only primitive types we care about for the robot.
+- `double` types can hold a decimal number and can be negative or positive.
+- `int` types can hold any integer value (there is a size limit actually but it's like 1000 or -999).
+- `boolean` types can hold a `true` or a `false`
+
+These are **Device Types** these represent devices.  
 - [`DcMotor`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/DcMotor.html)
 - [`Servo`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/Servo.html)
 - [`TouchSensor`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/TouchSensor.html)
@@ -67,7 +68,7 @@ Then there are **Device Types** (not actually some official term but let's use i
 
 ---
 # Initialization Section
-The **Initialization Section** is a set of functions that the robot executes when it initializes.  This phase lets the robot activate its hardware - Motors, Servos, or Sensors.  You can also set other variables to store data at the beginning, numerical or boolean (true/false).
+This is where the robot activates its hardware - Motors, Servos, or Sensors - like starting a car.  You can also store data in variables here.
 
     public void init(){  
         motorLeft = hardwareMap.dcmotor.get("motor_1");  
@@ -76,7 +77,7 @@ The **Initialization Section** is a set of functions that the robot executes whe
     }  
 ---
 ### Init Functions
-In initialization we do things like activating individual robot devices, motors, servos, sensors, etc.  
+We activate individual robot devices, motors, servos, sensors, etc.  
   
      public void init(){
        motorLeft = hardwareMap.dcMotor.get("bob");
@@ -84,15 +85,16 @@ In initialization we do things like activating individual robot devices, motors,
        motorLeft.setMode(RUN_WITHOUT_ENCODERS);
        //Or we can set some modes
 
-Things you can do to activate robot devices:  
+What you can do to activate robot devices:  
 - [DcMotor]()
 - [Servo]()
 - [DcMotorController]()
 - [ServoController]()
 
 Go to the [Device Types](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Device-Types) page to learn more about which functions can be run during init
+
 # Loop Section
-The **Loop Section** is a set of functions that will run continuously as part of controlling the bot.  Functions exist to set the power of motors, the position of servos, or to retrieve the data from sensors.  One can change or use other variables that store data as well.
+The functions in this section run continuously when robot starts.  Functions set the power of motors, the position of servos, or retrieve the data from sensors.  One can change or use variables that store data as well.  
   
     public void loop(){  
         servoArm.setPosition(0.33);  
@@ -101,7 +103,8 @@ The **Loop Section** is a set of functions that will run continuously as part of
     }
 ---  
 ### Loop Functions
-In the loop we write commands and conditional statements to control the robot.  These things are looped around continuously until the robot is stopped.
+Conditionals say that commmands run when a game controller button is pushed. That is the `if` statement.  
+
 
     public void loop(){
         motorLeft.setPower(gamepad1.left_stick_y);
