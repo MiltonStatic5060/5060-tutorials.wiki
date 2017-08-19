@@ -1,4 +1,4 @@
-***This is a crash course in Java, teaching you just enough of the basics to program the robot.  Go ahead and open up your code editor of choice and get started.***
+***This is a crash course in Java, teaching you just enough of the basics to program the robot.  Go ahead and open up your code editor of choice and get started. Note: these are simplified lessons. [Here](https://www.tutorialspoint.com/java/java_basic_syntax.htm) are advanced ones.***
 
 # Programming in General
 
