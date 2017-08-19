@@ -16,7 +16,9 @@ You must use and make **Variables** and **Functions**.
   
 Each opmode starts with a template which we fill in.  
 
-Three sections, the **Variable Section**, the **Initialization Section**, and the **Loop Section**. Variable Section starts when the opmode is first chosen on the phones to use.  Then the robot is Initialized, starting its robot parts. Finally, the robot runs and loops a set of commands controlled by the game controller.
+Three sections, the **Variable Section**, the **Initialization Section**, and the **Loop Section**. 
+
+Variable Section starts when the opmode is first chosen on the phones.  Then the robot is Initialized, starting its robot parts and then it runs and loops a set of commands controlled by the game controller.
 
 --- 
 ***All of these sections are held within code that looks like this:***
