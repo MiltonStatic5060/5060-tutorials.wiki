@@ -26,8 +26,7 @@ NEVER SET THE POWER OF THE MOTORS IN INIT.  THIS WILL MOVE THE MOTORS AND YOU CA
 Go ahead and set the power of the motors whenever you want to now, this is the official time for the robot to be able to move.
 
     armMotor.setPower(1); //Must set to 0 to stop motor. 
-    //If you leave it set to 1, and not change it after, 
-    //it will stay 1.
+    //motor power goes from -1 to 1
 
 That's pretty much it.  Here's the official [DcMotor](https://miltonstatic5060.github.io/5060-tutorials/index.html) documentation
 
