@@ -1,5 +1,8 @@
+- [How To Java](https://github.com/MiltonStatic5060/5060-tutorials/wiki/How-To-Java)
+
 ### Documentation:
 General Code Writing:
+- [How To Java](https://github.com/MiltonStatic5060/5060-tutorials/wiki/How-To-Java)
 - [OpModes](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Writing-Code#opmodes)  
 - [Variable Types](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Writing-Code#variable-types)  
 - [Init Functions](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Writing-Code#init-functions)  
