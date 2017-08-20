@@ -16,7 +16,7 @@ Comments are notes in the code and they are ignored by the computer.
 
 To program one uses **functions** and **variables** to make a computer do computations.  
 
-***Sometimes they're simple operations:***
+***This is a function***
 
     System.out.println( "Hello World." );
     //This makes the system print out a line of text
@@ -30,7 +30,7 @@ To program one uses **functions** and **variables** to make a computer do comput
 Put a semicolon at the end of each statement.  
 Examples follow.
 
-***Variables look like this:***
+***These are variables***
 
     int myNumber = 98;
     boolean myBool = true;
@@ -78,7 +78,8 @@ Variables store information.
     //the double quotes indicate a word, called a string in programming
 
 # Java Classes
-In Java, each file of code we write makes a class.  The filename is the class name. Uppercase the first letter, then uppercase the first letter of each word that follows. No spaces.
+In Java, each file of code we write makes a class.  The file name is the class name. Uppercase the first letter, then uppercase the first letter of each word that follows. No spaces. 
+filename: `MyClassIsRightHere.java`
 
     public class MyClassIsRightHere {
         public static void main(){
@@ -97,7 +98,8 @@ In a class we make functions and variables. We fill functions with other functio
 
         }
         public static int helloFunc(){
-            return 62;
+            int number = 62;
+            return number;
         }
     }
 
@@ -116,14 +118,27 @@ You can **import** the stuff from another class/package and use it in your curre
 Just forget the `import` statement when the two classes are in the same folder.  In this example, jcode is the folder that holds MyClassIsRightHere.java
 
 # Java Identifiers
-The `public static void` thing must be confusing.
+The `public static void` thing is confusing.
 
 When you make a class or function, you say `public` to allow other classes to use its functions.  `helloFunc()` of `MyClassIsRightHere` is public, so you can use it in `MyNewClass`. There is also `private` for functions and says outside classes can't use it.
 
-The `static` is for the next section.  
 
-`void` is actually a variable type.  It actually means **nothing**.  This is the `return` type.  `helloFunc()` has a return type of `int`, an integer, 62. `return` means the function gives back data, an `int` of 62.
+The `static` is explained in **Java Objects** section.  
+(The word `static` is either used or left out.)
 
+    public static void aFunction(){}
+    public void bFunction(){}
+
+
+The word before the function name is the `return` type. `return` means the function gives back data.  
+
+ `void` is a variable type.  It actually means **nothing**.  When a function has a `void` return type, it will return **nothing**.  
+ 'int' is a variable type. When a function has an`int` return type, it will return an integer.  
+
+    public static int helloFunc(){
+        int number = 62;
+        return number;
+    }
     int myNumber = helloFunc();
     //myNumber equals 62 now
 
@@ -135,7 +150,7 @@ An object is a kind of variable. It stores things in it.  Think of it as a stora
     |  my | |
     | box | |
     |_____|/
-This box is created with a blueprint. Think of building multiple houses with one blueprint, except they are multiple boxes. these boxes are metaphors for programming **objects**.
+This box is created with a blueprint. Think of building multiple houses with one blueprint, except they are multiple boxes. These boxes are metaphors for programming **objects**.
 
 My blueprint is a java class.
 
@@ -168,9 +183,22 @@ In another class, I make objects and do stuff with them.
 
 So these are objects.  Objects are individual containers/boxes for holding info.  They look like variables, but objects are complicated ways to store data. Objects also have functions.  Complicated is good sometimes.
 
-`getHeight()` of the `MyBox` class doesn't have a `static` identifier.  no `static` means you need to make an object, then do the function on the object.
+`getHeight()` of the `MyBox` class doesn't have a `static` identifier.  No `static` means you need to make an object, then do the function on the object.
 
-put a `static` there and you don't need to make an object first.  like calling `helloFunc()` from its class name instead of calling `getHeight()` from the `ryanBox` object.
+        public MyBox(){
+            this.height = 4;
+        }
+
+        public int getHeight(){
+            return this.height;
+        }
+
+Put a `static` there and you don't need to make an object first.  Like calling `helloFunc()` from its class name instead of calling `getHeight()` from the `ryanBox` object.  
+
+    public static int helloFunc(){
+        int number = 62;
+        return number;
+    }
 
 # If Statement
 This is an `if` statement.
@@ -179,7 +207,7 @@ This is an `if` statement.
         helloFunc();
     }
 
-when the `if`'s parentheses have a `true` the stuff inside may run, and doesn't with `false.
+when the `if`'s parentheses have a `true` the stuff inside may run, and doesn't with `false`.
 
 You can make a variable and put it in instead.
 
