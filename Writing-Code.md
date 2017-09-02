@@ -6,7 +6,6 @@ We use a programming language, **Java**
 You must use and make **Variables** and **Functions**.    
 - **Variables** represent motors, servos, and sensors on robot.  
 - **Functions** do things. Controlling motors, servos and getting sensor data.
-  
 
 ---  
 
@@ -15,11 +14,11 @@ You must use and make **Variables** and **Functions**.
 
 We fill in three sections, 
 the **Variable Section**,  
-the **Initialization Section**,  
+the **Initialization Section**,   
 the **Loop Section**.  
 
 VARIABLE Section starts when the opmode is chosen.  
-Then the robot INITIALIZES, starting the engines.
+Then the robot INITIALIZES, starting the engines.  
 Finally it runs. It LOOPS a set of commands controlled by the game controller.
 
 --- 
