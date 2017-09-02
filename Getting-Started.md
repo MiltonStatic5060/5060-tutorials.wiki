@@ -1,7 +1,9 @@
+## [Click here if  you cant figure out which to start with](https://github.com/MiltonStatic5060/5060-tutorials/wiki/FAQ#which-programming-style-should-i-use)
+
 # For Normal Programmers (Can be done on any computer)
 Maybe learn Java first, but you don't need to (we'll try to cover that)
 
-**Download and install** [Java](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+**Download and install** [Java](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)  
 Windowsx86 is 32-bit. Do it if you don't know what bit you have.
 
 **Download a code editor.** Microsoft Word or Notepad won't cut it.  
