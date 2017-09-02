@@ -2,8 +2,7 @@ We use a programming language, **Java**
 **Java** is an object-oriented, statically-typed language. (not important)
 
 [Click Here For A Java Crash Course](https://github.com/MiltonStatic5060/5060-tutorials/wiki/How-To-Java)
-
-For programming, here are the basic things needed.  
+  
 You must use and make **Variables** and **Functions**.    
 - **Variables** represent motors, servos, and sensors on robot.  
 - **Functions** do things. Controlling motors, servos and getting sensor data.
@@ -12,22 +11,24 @@ You must use and make **Variables** and **Functions**.
 ---  
 
 # OpModes
-**Opmodes** are **Java classes** that are the blueprint that tell the robot when to move which parts.  These opmodes go into an Android app which is installed on two phones that communicate with each other. One on the robot which we install and one phone with a driver with game controllers attached.
-  
-Each opmode starts with a template which we fill in.  
+**Opmodes** are **Java classes** that are the blueprint that tell the robot when to move which parts.
 
-Three sections, the **Variable Section**, the **Initialization Section**, and the **Loop Section**. 
+We fill in three sections, 
+the **Variable Section**,  
+the **Initialization Section**,  
+the **Loop Section**.  
 
-Variable Section starts when the opmode is first chosen on the phones.  Then the robot is Initialized, starting its robot parts and then it runs and loops a set of commands controlled by the game controller.
+VARIABLE Section starts when the opmode is chosen.  
+Then the robot INITIALIZES, starting the engines.
+Finally it runs. It LOOPS a set of commands controlled by the game controller.
 
 --- 
-***All of these sections are held within code that looks like this:***
+***All of three sections together:***
 
     public class RyanOpMode extends OpMode {
         //Variable Section
-    
         //Place Code Here
-        
+
         public void init(){
             //Initialization Section
 
