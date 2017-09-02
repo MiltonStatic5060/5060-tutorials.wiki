@@ -24,9 +24,9 @@ or
 # For Block Programmers (Must be setup at the club first)
 (kinda like [Scratch](https://scratch.mit.edu/))
 
-**Get an Android Phone. (maybe don't buy one just for this)**  Install [this apk application](https://github.com/ftctechnh/ftc_app/releases/download/v3.1_fixed/FtcRobotController-release.apk) on the phone.  
+**Get an Android Phone from the club room. (maybe don't buy one just for this)**  Install [this apk application](https://github.com/ftctechnh/ftc_app/releases/download/v3.1_fixed/FtcRobotController-release.apk) on the phone.  
 
-**Get the robot.** you'll need to do [this]() at least once to get setup.
+**Get the robot.** you'll need to do [this](https://github.com/ftctechnh/ftc_app/wiki/Configuring-Your-Hardware) at least once to get setup.
 
 **Now:**  
 [Learn the FTC Blocks way to program the robot](https://github.com/ftctechnh/ftc_app/wiki/Writing-an-Op-Mode-with-FTC-Blocks) (redirect to FTC wiki)   
