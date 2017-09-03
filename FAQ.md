@@ -1,5 +1,5 @@
 # Can I Join Robot Club?
-We ABSOLUTELY take anybody who's willing to join and learn how to make a robot.  Only requirements we have are alive, human, grades 9-12 and somehow present at Milton High School in Milton, MA, USA.  We officially meet on Tuesdays and Thursdays, although we'd like to meet everyday when possible.  We'll say when we meet on extra days.
+We ABSOLUTELY take anybody who's willing to join and learn how to make a robot.  Only requirements we have are: alive, human, in grades 9-12, and somehow present at Milton High School in Milton, MA, USA.  We officially meet on Tuesdays and Thursdays, although we'd like to meet everyday when possible.  We'll say when we meet on extra days.
 
 If you already know how to make a robot then it would be great if you could teach us something too.
 3D Printing skills may be used and/or taught in this club.
