@@ -19,14 +19,16 @@ One who cannot understand how the whole robot functions (programming) cannot dic
 2017-2018 Competition Season  
 **Ryan Au** - President (Chief Programmer)  
 **Cooper Madigan** - Vice President (Assisstant Programmer / Chief Builder)  
-**Edward Enyedy** - Secretary (Anybody to keep the binder / Chief of Design)  
-**Nobody?** - Treasurer (Anybody super nice that can get sponsors/make money)  
+**Edward Enyedy** (out for swimming) - Secretary (Anybody to keep the binder / Chief of Design)  
+**Nobody?** - Treasurer (Anybody super nice that can get sponsors / make money)  
+**Matt & Rebecca** - The Twins (They help out with anything and everything when they're there)  
+**Abel** - Don't make him Treasurer  
 
-(Past) 2016-2017 Season
-Alex Dustin and Andrew Arcieri - President(s)
-Ryan Au - Stand-in President at the end
+(Past) 2016-2017 Season  
+Alex Dustin and Andrew Arcieri - President(s)  
+Ryan Au - Stand-in President at the end  
 
-(Past) 2015-2016 Season
+(Past) 2015-2016 Season  
 Alex Dustin and Andrew Arcieri  
 (One was president, and one was v.p.)
 
