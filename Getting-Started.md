@@ -1,4 +1,4 @@
-## [Click here if  you cant figure out which to start with](https://github.com/MiltonStatic5060/5060-tutorials/wiki/FAQ#which-programming-style-should-i-use)
+[Click here if  you cant figure out which to start with](https://github.com/MiltonStatic5060/5060-tutorials/wiki/FAQ#which-programming-style-should-i-use)
 
 # For Normal Programmers (Can be done on any computer)
 Maybe learn Java first, but you don't need to (we'll try to cover that)
