@@ -16,10 +16,19 @@ Builders are actually meant to do the grunt work of building the bulk of the rob
 
 One who cannot understand how the whole robot functions (programming) cannot dictate how the club should be run or how the robot should be built.
 
-President (Chief Programmer)  
-Vice President (Assisstant Programmer / Head Builder)  
-Secretary (Anybody to keep the binder)  
-Treasurer (Anybody super nice that can get sponsors/make money)    
+2017-2018 Competition Season  
+**Ryan Au** - President (Chief Programmer)  
+**Cooper Madigan** - Vice President (Assisstant Programmer / Chief Builder)  
+**Edward Enyedy** - Secretary (Anybody to keep the binder / Chief of Design)  
+**Nobody?** - Treasurer (Anybody super nice that can get sponsors/make money)  
+
+(Past) 2016-2017 Season
+Alex Dustin and Andrew Arcieri - President(s)
+Ryan Au - Stand-in President at the end
+
+(Past) 2015-2016 Season
+Alex Dustin and Andrew Arcieri  
+(One was president, and one was v.p.)
 
 # Which Programming Style Should I Use?
 
