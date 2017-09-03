@@ -22,7 +22,9 @@ clone our [ftc_app git repo](https://github.com/MiltonStatic5060/ftc_app)
 **You now have the tools for either:**  
 [Our Robot Crash Course](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Writing-Code#top)  
 or  
-[Our Java Crash Course](https://github.com/MiltonStatic5060/5060-tutorials/wiki/How-To-Java)
+[Our Java Crash Course](https://github.com/MiltonStatic5060/5060-tutorials/wiki/How-To-Java)  
+or  
+[Download Official FTC Training Doc](https://github.com/ftctechnh/ftc_app/files/989936/FTC_SDK_UserMan_v2_2_rel02.pdf)
 
 # For Block Programmers (Must be setup at the club first)
 (kinda like [Scratch](https://scratch.mit.edu/))
@@ -36,4 +38,4 @@ Install [this apk app]() on the other one.
 **Now:**  
 [This pdf is all that is needed to block program](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/2017-2018/blocks-programming-training-manual-mr.pdf) (Skip to page 18)
 
-[Github version of block programming](https://github.com/ftctechnh/ftc_app/wiki/Writing-an-Op-Mode-with-FTC-Blocks) (redirect to FTC wiki)   
+[Github version tutorial for block programming](https://github.com/ftctechnh/ftc_app/wiki/Writing-an-Op-Mode-with-FTC-Blocks) (redirect to FTC wiki)   
