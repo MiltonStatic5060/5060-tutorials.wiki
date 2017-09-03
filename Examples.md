@@ -39,13 +39,13 @@
                 motorRigth.setPower(gamepad1.rigth_stick_y);
 
                 //ONE STICK DRIVING
-                double drivePower = -(gamepad2.left_stick_y);
-                double driveDirection = gamepad2.left_stick_x;
-                double left = Range.clip(drivePower + driveDirection , -1 , 1);
-                double right = Range.clip(drivePower - driveDirection, -1 , 1)
+                //double drivePower = -(gamepad2.left_stick_y);
+                //double driveDirection = gamepad2.left_stick_x;
+                //double left = Range.clip(drivePower + driveDirection , -1 , 1);
+                //double right = Range.clip(drivePower - driveDirection, -1 , 1)
 
-                motorLeft.setPower(left);
-                motorRigth.setPower(right);
+                //motorLeft.setPower(left);
+                //motorRight.setPower(right);
             }
         }
 </details>
