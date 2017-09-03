@@ -1,7 +1,7 @@
 # Welcome to the 5060-tutorials wiki!
-This wiki is a guide to teach the ropes of programming the robot for [FTC Competitions](https://www.firstinspires.org/robotics/ftc).  
+This wiki is a guide to teachhow to program the robot for [FTC Competitions](https://www.firstinspires.org/robotics/ftc).  
 
-The FTC People say we shall use Android apps and phones to control the robots since the 2016.  We use Java now to program Android. 
+The FTC People say we shall use Android apps and phones to control the robots since the 2016 competition.  We use Java for this. Or Block Programming, if you're familiar with Scratch.
 
 This is the [official code](https://github.com/ftctechnh/ftc_app) that they post. They tell us to use [Android Studio](https://developer.android.com/studio/index.html) to build our Android apps.
 

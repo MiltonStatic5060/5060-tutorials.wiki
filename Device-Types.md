@@ -1,15 +1,26 @@
 # DcMotor
 Description:  
-Code to represent a big silver tetrix motor on the robot.  
+A big silver tetrix motor.  
 
 Variable Type:  `DcMotor`  
 example usage:  
 
-    DcMotor armMotor;
+    public class MotorTest extends OpMode {
+        DcMotor motor1;
+        public void init(){
+            motor1 = hardwareMap.dcMotor.get("first_motor");
+        }
+        public void loop(){
+            if(gamepad1.a){
+                motor1.setPower(-0.5);
+            } else {
+                motor1.setPower(0);
+            }
+        }
+    }
 
 ### Initialization Usage
 The hardwareMap usage activates the motor and connects the real world device to your digital variable.  You must use this function for this and any device you ever use from the robot. Motors, Servos, Controllers, Modules, or Sensors.  
-*required
 
     armMotor = hardwareMap.dcMotor.get("my_motorName");
 

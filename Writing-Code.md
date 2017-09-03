@@ -42,7 +42,7 @@ Finally it runs. It LOOPS a set of commands controlled by the game controller.
     }
 
 # Variable Section
-The **Variable Section** is where we define the variables (obviously). Variables can be devices on the robot, or they can store information, like a decimal value or a true/false.
+The **Variable Section** is where we define the variables.  Variables can be devices on the robot, or they can store information.
   
     //Variable Section
     DcMotor motorLeft;
@@ -52,14 +52,14 @@ The **Variable Section** is where we define the variables (obviously). Variables
     boolean onTheGround = True;
 --- 
 ### Variable Types
-Variables can store numbers, letters, words, boolean (true/false).  All variables have a type.  Only variables of the same type can usually be added or subtracted, or combined.  **Primitive Types** are basic Java types that store simple stuff  
+Variables can store numbers, letters, words, boolean (true/false).  All variables have a type.  Only variables of the same type can usually be added or subtracted, or combined.
 
-These are the only primitive types we care about for the robot.
-- `double` types can hold a decimal number and can be negative or positive.
-- `int` types can hold any integer value (there is a size limit actually but it's like 1000 or -999).
-- `boolean` types can hold a `true` or a `false`
+These are the only **primitive types** we care about.
+- `double` - a decimal number and can be negative or positive.
+- `int` - integer value (there is a size limit but it's like 1000 or -999).
+- `boolean` - a `true` or a `false`
 
-These are **Device Types** these represent devices.  
+These are some **Device Types**.  
 - [`DcMotor`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/DcMotor.html)
 - [`Servo`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/Servo.html)
 - [`TouchSensor`](https://miltonstatic5060.github.io/5060-tutorials/com/qualcomm/robotcore/hardware/TouchSensor.html)
@@ -78,7 +78,6 @@ This is where the robot activates its hardware - Motors, Servos, or Sensors - li
         onTheGround = False;  
     }  
 ---
-### Init Functions
 We activate individual robot devices, motors, servos, sensors, etc.  
   
      public void init(){
@@ -87,16 +86,10 @@ We activate individual robot devices, motors, servos, sensors, etc.
        motorLeft.setMode(RUN_WITHOUT_ENCODERS);
        //Or we can set some modes
 
-What you can do to activate robot devices:  
-- [DcMotor]()
-- [Servo]()
-- [DcMotorController]()
-- [ServoController]()
-
 Go to the [Device Types](https://github.com/MiltonStatic5060/5060-tutorials/wiki/Device-Types) page to learn more about which functions can be run during init
 
 # Loop Section
-The functions in this section run continuously when robot starts.  Functions set the power of motors, the position of servos, or retrieve the data from sensors.  One can change or use variables that store data as well.  
+The functions in this section run continuously when the robot starts.  Functions set the power of motors, the position of servos, or retrieve the data from sensors.  One can change or use variables that store data as well. 
   
     public void loop(){  
         servoArm.setPosition(0.33);  
@@ -104,9 +97,8 @@ The functions in this section run continuously when robot starts.  Functions set
         motorRight.setPower(motorPower);
     }
 ---  
-### Loop Functions
-Conditionals say that commmands run when a game controller button is pushed. That is the `if` statement.  
 
+Conditionals say that commmands run when a game controller button is pushed. That is the `if` statement. 
 
     public void loop(){
         motorLeft.setPower(gamepad1.left_stick_y);
